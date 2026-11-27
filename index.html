@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="icon" href="./images/favicon-food.jpg">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <header id="header" class="bg-white">
+       <div class="container">
+          <div class="d-flex justify-content-between align-items-center">
+             <div class="d-flex align-items-center gap-3">
+                <div class="icon-content d-flex justify-content-center align-items-center rounded-circle">
+                  <i class="fa-solid fa-utensils text-white"></i>
+
+                </div>
+                <div>
+                  <h1 class="header-title fw-bold">What's For Dinner</h1>
+                  <p class="header-text">Your daily meal inspiration</p>
+                </div>
+             </div>
+             <div class="icons-nav d-md-flex d-none align-items-center">
+               <button class="btn btn-link border-0 p-0">
+                  <i class="fa-solid fa-bookmark"></i>
+               </button>
+                <button class="btn btn-link border-0 p-0">
+                  <i class="fa-solid fa-clock-rotate-left"></i>
+               </button>
+                <button class="btn btn-link border-0 p-0">
+                  <i class="fa-solid fa-gear"></i>
+               </button>
+               <img src="./images/avatar-2.jpg" class="rounded-circle" alt="Profile" width="40" height="40">
+             </div>
+             <button id="mobile-menu-btn" class="btn btn-link d-md-none p-0 border-0" data-bs-toggle="collapse" data-bs-target="#mobile-menu">
+               <i class="fa-solid fa-bars"></i>
+             </button>
+
+          </div>
+          <div id="mobile-menu" class="mt-4 pb-4 pt-4 d-md-none collapse">
+            <div class="d-flex flex-column gap-4">
+               <button class="btn btn-link d-flex align-items-center">
+                  <i class="fa-solid fa-bookmark"></i>
+                  <span>Saved Recipes</span>
+               </button>
+               <button class="btn btn-link d-flex align-items-center">
+                  <i class="fa-solid fa-clock-rotate-left"></i>
+                   <span>Recent</span>
+               </button>
+               <button class="btn btn-link d-flex align-items-center">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+               </button>
+               <button class="btn btn-link d-flex align-items-center">
+                <img src="./images/avatar-2.jpg" class="rounded-circle" alt="Profile" width="32" height="32">
+                <span>Profile</span>
+
+               </button>
+
+            </div>
+
+          </div>
+       </div>
+    </header>
+   
+    <main id="main-content" class="mx-auto">
+        <section id="recipe-display-section" class="bg-white overflow-hidden">
+          <div id="recipe-content" class="d-flex flex-column flex-md-row gap-0">
+           <div id="image" class="position-relative">
+              <img src="./images/shrimp pasta.png" class="w-100 h-100"  alt="Honey Garlic shrimp">
+              <div class="reviews position-absolute bg-white rounded-pill">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="fa-solid fa-star star-icon"></i>
+                  <span id="rating-average">4.9</span>
+                  <span id="rating-quantity">(187 reviews)</span>
+
+                </div>
+              </div>
+              <div class="cook-recepie-content position-absolute">
+               <div class="recipe-time-component gap-4 text-center">
+                   <div>
+                     <i class="fa-solid fa-clock mb-2"></i>
+                     <p class="prep-time-text">Prep Time</p>
+                     <p class="minutes fw-bold">10 min</p>
+                  </div> 
+                  <div>
+                    <i class="fa-solid fa-fire-burner mb-2"></i>
+                    <p class="cook-time-info">Cook Time</p>
+                    <p class="fw-bold" id="cook-time-display">20 min</p>
+
+                  </div>
+                  <div>
+                  <i class="fa-solid fa-users mb-2"></i>
+                  <p class="serving">Servings</p>
+                  <p class="fw-bold" id="servings-display">4 people</p>
+                </div>
+
+               </div>
+
+              </div>
+           </div>
+           <div class="recipe-components overflow-y-auto">
+            <div class="recipe-info d-flex gap-5 align-items-start justify-content-between">
+              <div>
+                <div class="d-flex align-items-center mb-3 gap-3">
+                  <span class="rounded-pill" id="difficulty-badge">Intermediate</span>
+                  <span id="category-badge" class="rounded-pill">Italian</span>
+
+                </div>
+                <h3 id="recipe-name" class="mb-2 fw-bold">Shrimp Pasta</h3>
+                <p id="recipe-description">Succulent, pan-seared shrimp tossed with al dente linguine in a rich,</p>
+              </div>
+              <div class="media-icons d-flex order-1 align-self-md-center order-md-0 align-self-end">
+               <button class="btn-mark d-flex justify-content-center align-items-center"><i class="fa-solid fa-bookmark"></i></button>
+               <button class="btn-share d-flex justify-content-center align-items-center"><i class="fa-solid fa-share-nodes"></i></button>
+              </div>
+              
+            </div>
+            <div id="time-warning" class="warningClass">
+              <div class="d-flex align-items-center">
+                 <i class="fa-solid fa-triangle-exclamation fs-5"></i>
+                 <div>
+                  <p class="prep-time-badge">
+                    Extended Preparation Time
+                  </p>
+                  <p class="desc-recipe">
+                    This recipe requires more than 45 minutes to prepare. Plan
+                    accordingly!
+                  </p>
+                 </div>
+              </div>
+
+            </div>
+           <ul class="nav nav-tabs" id="myTab" role="tablist">
+                <li class="nav-item col-3 col-md-3" role="presentation">
+                  <button class="nav-link active text-truncate" id="ingredients-tab" data-bs-toggle="tab" data-bs-target="#ingredients-tab-pane" type="button" role="tab" aria-controls="ingredients-tab-pane" aria-selected="true">
+                   <i class="fa-solid fa-list-check flex-shrink-0"></i>  
+                   <span class="text-truncate">Ingredients</span></button>
+                </li>
+                <li class="nav-item col-3 col-md-3" role="presentation">
+                  <button class="nav-link text-truncate" id="instructions-tab" data-bs-toggle="tab" data-bs-target="#instructions-tab-pane" type="button" role="tab" aria-controls="instructions-tab-pane" aria-selected="false">
+                  <i class="fa-solid fa-book-open flex-shrink-0"></i>  
+                  <span class="text-truncate">Instructions</span>
+                  </button>
+                </li>
+                <li class="nav-item col-3 col-md-3" role="presentation">
+                  <button class="nav-link text-truncate" id="nutrition-tab" data-bs-toggle="tab" data-bs-target="#nutrition-tab-pane" type="button" role="tab" aria-controls="nutrition-tab-pane" aria-selected="false">
+                    <i class="fa-solid fa-chart-pie flex-shrink-0"></i>
+                    <span class="text-truncate">Nutrition</span>
+                  </button>
+                </li>
+                 <li class="nav-item col-3 col-md-3" role="presentation">
+                  <button class="nav-link text-truncate" id="tips-tab" data-bs-toggle="tab" data-bs-target="#tips-tab-pane" type="button" role="tab" aria-controls="tips-tab-pane" aria-selected="false">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <span class="text-truncate">Chef's Tips</span>
+                  </button>
+                </li>
+               
+             </ul>
+               <div class="tab-content" id="myTabContent">
+                <div class="tab-pane fade show active" id="ingredients-tab-pane" role="tabpanel" aria-labelledby="ingredients-tab" tabindex="0">
+                  <div class="igredient-text">
+                    <ul id="ingredients-list">
+                      <li class="d-flex align-items-start">
+                        <div class="small-list-circles rounded-circle d-flex justify-content-center align-items-center flex-shrink-0">
+                          1
+                          
+                        </div>
+                        
+                        <span class="list-span">350g linguine or fettuccine pasta</span>
+                      </li>
+                      <li class="d-flex align-items-start">
+                        <div class="small-list-circles rounded-circle d-flex justify-content-center align-items-center flex-shrink-0">
+                          2
+                        </div>
+                        <span class="list-span">450g large shrimp, peeled and deveined</span>
+                      </li>
+                      <li class="d-flex align-items-start">
+                        <div class="small-list-circles rounded-circle d-flex justify-content-center align-items-center flex-shrink-0">
+                         3
+                        </div>
+                        <span class="list-span">3 tbsp unsalted butter & 1 tbsp olive oil</span>
+                      </li>
+                      <li class="d-flex align-items-start">
+                        <div class="small-list-circles rounded-circle d-flex justify-content-center align-items-center flex-shrink-0">
+                         4
+                        </div>
+                        <span class="list-span">4 cloves garlic, minced</span>
+                      </li>
+                      <li class="d-flex align-items-start">
+                        <div class="small-list-circles rounded-circle d-flex justify-content-center align-items-center flex-shrink-0">
+                         5
+                        </div>
+                        <span class="list-span">1 cup heavy cream</span>
+                      </li>
+                      <li class="d-flex align-items-start">
+                        <div class="small-list-circles rounded-circle d-flex justify-content-center align-items-center flex-shrink-0">
+                         6
+                        </div>
+                        <span class="list-span">¾ cup freshly grated Parmesan cheese</span>
+                      </li>
+                      <li class="d-flex align-items-start">
+                        <div class="small-list-circles rounded-circle d-flex justify-content-center align-items-center flex-shrink-0">
+                         7
+                        </div>
+                        <span class="list-span">½ tsp red pepper flakes, salt, and black pepper</span>
+                      </li>
+                      <li class="d-flex align-items-start">
+                        <div class="small-list-circles rounded-circle d-flex justify-content-center align-items-center flex-shrink-0">
+                          8
+                        </div>
+                        <span class="list-span">Juice of ½ lemon and fresh chopped parsley for garnish</span>
+                      </li>
+                      
+                    </ul>
+
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="instructions-tab-pane" role="tabpanel" aria-labelledby="instructions-tab" tabindex="0">
+                  <div class="instuction-text">
+                    <div id="instructions-list">
+                      <div class="d-flex align-items-start">
+                        <div class="numbered-list d-flex justify-content-center align-items-center fw-bold flex-shrink-0 text-white">
+                          1
+                          
+                        </div>
+                        <div class="list-lines flex-1 pt-2">
+                            <p>Boil pasta in salted water until al dente; reserve ½ cup of pasta water before draining.</p>
+
+                          </div>
+                      </div>
+                      <div class="d-flex align-items-start">
+                        <div class="numbered-list d-flex justify-content-center align-items-center fw-bold flex-shrink-0 text-white">
+                          2
+
+                        </div>
+                        <div class="list-lines flex-1 pt-2">
+                            <p>Season shrimp with salt and pepper. Sear in olive oil and 1 tbsp butter over medium-high heat for 1–2 minutes per side until pink, then remove.</p>
+
+                          </div>
+                      </div>
+                      <div class="d-flex align-items-start">
+                        <div class="numbered-list d-flex justify-content-center align-items-center fw-bold flex-shrink-0 text-white">
+                          3
+
+                        </div>
+                        <div class="list-lines flex-1 pt-2">
+                            <p>Lower heat, melt remaining butter, and sauté garlic and red pepper flakes for 30 seconds.</p>
+
+                          </div>
+                      </div>
+                      <div class="d-flex align-items-start">
+                        <div class="numbered-list d-flex justify-content-center align-items-center fw-bold flex-shrink-0 text-white">
+                          4
+
+                        </div>
+                        <div class="list-lines flex-1 pt-2">
+                            <p>Pour in heavy cream and simmer gently for 3 minutes. Whisk in Parmesan cheese until smooth.</p>
+
+                          </div>
+                      </div>
+                      <div class="d-flex align-items-start">
+                        <div class="numbered-list d-flex justify-content-center align-items-center fw-bold flex-shrink-0 text-white">
+                         5
+
+                        </div>
+                         <div class="list-lines flex-1 pt-2">
+                            <p>Toss pasta and shrimp into the sauce, adding reserved pasta water as needed for silkiness. Finish with lemon juice and parsley.</p>
+
+                          </div>
+                      </div>
+                      
+
+                    </div>
+
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="nutrition-tab-pane" role="tabpanel" aria-labelledby="nutrition-tab" tabindex="0">
+                  <div class="nutrition-text">
+                    <div class="nutritions">
+                       <div class="nutri-items d-flex align-items-center justify-content-between p-4">
+                          <div class="d-flex align-items-center">
+                            <div class="calories-item d-flex justify-content-center align-items-center">
+                              <i class="fa-solid fa-fire"></i>
+
+                            </div>
+                            <span class="calory-text text-gray-700 font-medium text-xs md:text-base">Calories</span>
+
+                          </div>
+                          <span class="span-kcal text-base md:text-xl font-bold text-gray-900">320 kcal</span>
+                       </div>
+                       <div class="nutri-items d-flex align-items-center justify-content-between p-4">
+                        <div class="d-flex align-items-center">
+                            <div class="protein-item d-flex justify-content-center align-items-center">
+                              <i class="fa-solid fa-dumbbell"></i>
+
+                            </div>
+                            <span class="calory-text text-gray-700 font-medium text-xs md:text-base">Protein</span>
+
+                          </div>
+                          <span class="span-kcal text-base md:text-xl font-bold text-gray-900">34g</span>
+
+                       </div>
+                       <div class="nutri-items d-flex align-items-center justify-content-between p-4">
+                        <div class="d-flex align-items-center">
+                            <div class="carb-item d-flex justify-content-center align-items-center">
+                              <i class="fa-solid fa-wheat-awn"></i>
+
+                            </div>
+                            <span class="calory-text text-gray-700 font-medium text-xs md:text-base">Carbohydrates</span>
+
+                          </div>
+                          <span class="span-kcal text-base md:text-xl font-bold text-gray-900">18g</span>
+
+                       </div>
+                       <div class="nutri-items d-flex align-items-center justify-content-between p-4">
+                        <div class="d-flex align-items-center">
+                            <div class="fat-item d-flex justify-content-center align-items-center">
+                              <i class="fa-solid fa-droplet"></i>
+
+                            </div>
+                            <span class="calory-text text-gray-700 font-medium text-xs md:text-base">Fat</span>
+
+                          </div>
+                          <span class="span-kcal text-base md:text-xl font-bold text-gray-900">12g</span>
+
+                       </div>
+                       <div class="nutri-items d-flex align-items-center justify-content-between p-4">
+                        <div class="d-flex align-items-center">
+                            <div class="fiber-item d-flex justify-content-center align-items-center">
+                              <i class="fa-solid fa-seedling"></i>
+
+                            </div>
+                            <span class="calory-text text-gray-700 font-medium text-xs md:text-base">Fiber</span>
+
+                          </div>
+                          <span class="span-kcal text-base md:text-xl font-bold text-gray-900">5g</span>
+
+                       </div>
+                       <div class="nutri-items d-flex align-items-center justify-content-between p-4">
+                        <div class="d-flex align-items-center">
+                            <div class="sodium-item d-flex justify-content-center align-items-center">
+                              <i class="fa-solid fa-cube"></i>
+
+                            </div>
+                            <span class="calory-text text-gray-700 font-medium text-xs md:text-base">Sodium</span>
+
+                          </div>
+                          <span class="span-kcal text-base md:text-xl font-bold text-gray-900">840mg</span>
+
+                       </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="tips-tab-pane" role="tabpanel" aria-labelledby="tips-tab" tabindex="0">
+                 <div class="tips-text">
+                  <div id="tips-list">
+                    <div class="tips-item d-flex align-items-start p-4">
+                      <i class="fa-solid fa-circle-check"></i>
+                      <p>Do not overcook the shrimp</p>
+
+                    </div>
+                    <div class="tips-item d-flex align-items-start p-4">
+                      <i class="fa-solid fa-circle-check"></i>
+                      <p>pull them off the heat the exact second they curl into a "C" shape; an "O"</p>
+
+                    </div>
+                    <div class="tips-item d-flex align-items-start p-4">
+                      <i class="fa-solid fa-circle-check"></i>
+                      <p>shape means they are overdone and rubbery.</p>
+
+                    </div>
+                    <div class="tips-item d-flex align-items-start p-4">
+                      <i class="fa-solid fa-circle-check"></i>
+                      <p>Always grate your own Parmesan so it melts smoothly without clumping.</p>
+                      
+                    </div>
+
+                  </div>
+
+                  </div>
+                </div>
+                
+               </div>
+              <div class="line-border d-flex align-items-center">
+                <button id="try-another-btn">
+                  <i class="fa-solid fa-rotate"></i>
+                  Try Another Recipe
+
+                </button>
+              </div>
+           </div>
+          </div>
+        </section>
+    </main>
+<!------------------------- main ------------------------------------------>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
