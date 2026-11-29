@@ -116,6 +116,12 @@
     .fa-rotate {
         margin-right: 8px;
     }
+     #image img {
+    object-fit: cover;
+    max-width: 100%;
+    height:auto;
+    
+}
     
     
 }
