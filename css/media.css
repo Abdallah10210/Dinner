@@ -12,13 +12,13 @@
         padding: .5rem;
     }
     .minutes {
-        font-size: 1rem;
+        font-size: 0.5rem;
     }
     #cook-time-display {
-        font-size: 1rem;
+        font-size: 0.5rem;
     }
     #servings-display {
-        font-size: 1rem;
+        font-size: 0.5rem;
     }
    
     #image {
@@ -74,10 +74,10 @@
     
     
     .cook-recepie-content {
-        padding: 0.875rem;
+        padding: 0.5rem;
     }
     .fa-clock {
-        font-size: 1.5rem;
+        font-size: 1rem;
 
     }
     
@@ -89,9 +89,13 @@
     } 
     
     .fa-users {
-        font-size: 1.5rem;
+        font-size: 1rem;
 
     }
+    .fa-fire-burner {
+        font-size: 1rem;
+    }
+        
     #recipe-name {
         font-size: 2.25rem;
     }
