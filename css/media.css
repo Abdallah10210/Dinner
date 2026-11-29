@@ -84,7 +84,7 @@
     .cook-time-info,.prep-time-text,.serving{
         font-size: 0.5rem;
     }
-    .minutes,#cook-time-display{
+    .minutes,#cook-time-display,#servings-display{
         font-size: 0.75rem;
     } 
     
