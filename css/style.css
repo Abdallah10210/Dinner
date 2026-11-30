@@ -152,13 +152,15 @@ body {
 }
 .fa-clock {
     color: #ff6900;
+    font-size: 1rem;
 }
 .fa-fire-burner {
     color: #fb2c36;
-    
+    font-size: 1rem;
 }
 .fa-users {
     color: #2b7fff;
+    font-size: 1rem;
 }
 .prep-time-text {
     color: #6a7282;
@@ -169,10 +171,7 @@ body {
     font-size: .875rem;
 }
 
-.cook-time-info {
-    color: #6a7282;
-    font-size: 0.75rem;
-}
+
 
 .serving {
     color: #6a7282;
@@ -185,7 +184,8 @@ body {
 }
 
 .cook-time-info {
-    font-size: 0.875rem;
+    color: #6a7282;
+    font-size: 0.75rem;
 }
 
 
