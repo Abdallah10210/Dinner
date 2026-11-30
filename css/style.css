@@ -176,11 +176,11 @@ body {
     color: #2b7fff;
 }
 .cook-time-info {
-    font-size: 0.5rem;
+    font-size: 0.75rem;
 }
 .serving {
     color: #6a7282;
-    font-size: 0.5rem;
+    font-size: 0.75rem;
 }
 
 #servings-display {
