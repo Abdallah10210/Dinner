@@ -153,6 +153,13 @@ body {
 .fa-clock {
     color: #ff6900;
 }
+.fa-fire-burner {
+    color: #fb2c36;
+    
+}
+.fa-users {
+    color: #2b7fff;
+}
 .prep-time-text {
     color: #6a7282;
     font-size: 0.75rem;
@@ -161,28 +168,26 @@ body {
     color: #101828;
     font-size: .875rem;
 }
-.fa-fire-burner {
-    color: #fb2c36;
-    font-size: 0.5rem;
-}
+
 .cook-time-info {
     color: #6a7282;
+    font-size: 0.75rem;
+}
+
+.serving {
+    color: #6a7282;
+    font-size: 0.75rem;
 }
 #cook-time-display {
     color:#101828;
     font-size: .875rem;
 
 }
-.fa-users {
-    color: #2b7fff;
-}
+
 .cook-time-info {
-    font-size: 1rem;
+    font-size: 0.875rem;
 }
-.serving {
-    color: #6a7282;
-    font-size: 0.75rem;
-}
+
 
 #servings-display {
     color:#101828;
